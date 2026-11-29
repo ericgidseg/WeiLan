@@ -21,6 +21,7 @@
   <img src="https://img.shields.io/badge/UI-SwiftUI%20%2B%20Liquid%20Glass-0A84FF?style=flat-square" alt="SwiftUI + Liquid Glass">
   <img src="https://img.shields.io/badge/Version-v1.8.6-24292F?style=flat-square" alt="Version v1.8.6">
   <img src="https://img.shields.io/badge/Tests-110%20Passing-2DA44E?style=flat-square" alt="Tests 110 Passing">
+  <a href="./LICENSE"><img src="https://img.shields.io/badge/License-Personal%20Use%20Only-D97706?style=flat-square" alt="License Personal Use Only"></a>
 </p>
 
 <p>
@@ -29,7 +30,8 @@
   <a href="#preview">界面预览</a> &nbsp;·&nbsp;
   <a href="#design">设计理念</a> &nbsp;·&nbsp;
   <a href="#architecture">技术架构</a> &nbsp;·&nbsp;
-  <a href="#quickstart">快速运行</a>
+  <a href="#quickstart">快速运行</a> &nbsp;·&nbsp;
+  <a href="#license">许可协议</a>
 </p>
 
 </div>
@@ -312,8 +314,22 @@ xcodebuild test \
 - **隐私与账号安全**：所有登录流程均在微博官方网页内完成，应用本身不收集、不接触也不保存账号密码。
 - **合理使用**：请遵守微博平台服务条款，控制合理的访问频率，仅限个人学习与交流用途。
 
+<br/>
+
+<a id="license"></a>
+
+## ✦ 开源许可与使用条款 · License
+
+本项目采用 **源码可见与个人学习许可协议（保留所有权利 / All Rights Reserved）**，完整条款请查阅 [LICENSE](./LICENSE)：
+
+- ✅ **允许**：阅读与研究源代码、架构设计与文档；在个人设备上本地克隆并自行编译运行，用于非商业学习与体验；出于个人学习或向本仓库提交 Issue / Pull Request 之目的在 GitHub Fork。
+- ❌ **禁止再分发**：禁止向任何第三方转发、镜像或分发源代码、修改版源码或编译产物（`.ipa` / `.app` / 安装包）。
+- ❌ **禁止上架与公开分发**：禁止打包、换皮或提交至 Apple App Store、公开 TestFlight、企业签名平台或任何第三方应用商店。
+- ❌ **禁止商用与倒卖**：禁止出售、倒卖、付费代签、变现或将本项目代码与视觉资源（含 `docs/showcase/*` 与应用图标）用于任何商业产品或服务。
+- ❌ **禁止移除版权声明**：请保留原有版权声明与 [LICENSE](./LICENSE) 文件；超出上述范围的用途请先通过 GitHub Issues 联系作者取得书面授权。
+
 ---
 
 <div align="center">
-  <sub><strong>微澜 · Weilan</strong> — 微波之间，静观世界</sub>
+  <sub><strong>微澜 · Weilan</strong> — 微波之间，静观世界 · Copyright © 2026 ericgidseg. All rights reserved.</sub>
 </div>

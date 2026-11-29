@@ -1,0 +1,102 @@
+微澜（Weilan）源码可见与个人学习许可协议（保留所有权利）
+Weilan Source-Available Personal Study License (All Rights Reserved)
+
+Copyright (c) 2026 ericgidseg. All rights reserved.
+
+================================================================================
+中文条款（如中英文条款存在歧义，以本协议保护版权人权益之最严格解释为准）
+================================================================================
+
+本仓库（https://github.com/ericgidseg/WeiLan）中的所有源代码、界面设计、文档及视觉资源
+（包括但不限于应用图标、docs/showcase/* 展示素材，统称「本软件」）均受著作权法保护，
+版权归版权人 ericgidseg 所有并保留一切未明确授予的权利。
+
+一、允许的使用范围（Permitted Uses）
+在遵守本协议全部条款的前提下，版权人授予您一项非独占、不可转让、不可再许可且可撤销的
+有限许可，仅限以下用途：
+1. 阅读与学习：浏览、阅读、研究本软件的源代码、架构设计与文档。
+2. 个人本地编译与体验：将本仓库克隆至本地，并在您本人拥有的设备上自行编译运行，仅用于
+   个人非商业性质的学习、技术研究与评估。
+3. GitHub Fork 与社区贡献：仅出于个人学习目的或在 GitHub 上向原仓库
+   （ericgidseg/WeiLan）提交 Issue / Pull Request 之目的进行 Fork。您提交的贡献默认
+   授权版权人在本项目中按相同或版权人决定的许可方式使用。
+
+二、明确禁止的行为（Prohibited Uses）
+未经版权人事先书面明确授权，您不得直接或间接实施以下任何行为：
+1. 禁止再分发（No Redistribution）：不得以任何形式向任何第三方重新分发、公开转发、镜像
+   托管或共享本软件的源代码、修改后的衍生源码、编译产物（包括但不限于 .ipa / .app /
+   签名包）或安装包。
+2. 禁止上架与公开分发（No Store / Public Distribution）：不得将本软件或其任何衍生作品
+   重新打包、换皮或提交上架至 Apple App Store、公开 TestFlight 链接、企业签名分发平台、
+   越狱源、网盘群组或任何第三方应用商店与分发渠道。
+3. 禁止商用与倒卖（No Commercial Use or Resale）：不得将本软件的任何代码、界面设计或
+   视觉资源（含 docs/showcase/* 与应用图标）用于任何商业用途，包括但不限于出售、倒卖、
+   付费代签名、收费打包、出租、授权许可、植入广告变现或捆绑集成到任何商业/付费产品或
+   服务中。
+4. 禁止移除版权声明（No Removal of Notices）：不得删除、隐藏、篡改本软件中的版权声明、
+   作者标识或本许可协议文件。
+
+三、免责声明与非官方声明（Disclaimer & No Warranty）
+1. 按原样提供：本软件按「现状（AS IS）」提供，不附带任何明示或暗示的担保（包括但不限于
+   适销性、特定用途适用性及不侵权担保）。因使用或无法使用本软件所产生的任何直接或间接
+   损失，版权人均不承担任何责任。
+2. 非官方第三方客户端：本软件为独立开发者个人学习与技术实践作品，与新浪微博官方无任何
+   隶属、授权、背书或商业合作关系。使用者应自行遵守相关平台服务条款与适用法律法规。
+
+四、额外授权申请（Written Authorization）
+任何超出本协议「允许的使用范围」的使用方式，均须事先通过 GitHub Issues
+（https://github.com/ericgidseg/WeiLan/issues）联系版权人 ericgidseg 并取得明确书面授权。
+违反本协议任何条款将导致上述有限许可自动终止。
+
+================================================================================
+ENGLISH TERMS
+================================================================================
+
+All source code, UI designs, documentation, and visual assets (including without
+limitation app icons and docs/showcase/* media assets; collectively, the
+"Software") in this repository (https://github.com/ericgidseg/WeiLan) are
+protected by copyright law. All rights not expressly granted herein are reserved
+by the copyright holder, ericgidseg.
+
+1. Permitted Uses
+Subject to your strict compliance with all terms of this License, the copyright
+holder grants you a limited, non-exclusive, non-transferable, non-sublicensable,
+and revocable permission solely to:
+  (a) Read and study the Software's source code, architecture, and documentation.
+  (b) Clone and compile the Software locally for personal, non-commercial study
+      and evaluation exclusively on devices owned and controlled by you.
+  (c) Fork this repository on GitHub solely for personal study or for submitting
+      Issues and Pull Requests back to ericgidseg/WeiLan. Any contributions you
+      submit are granted to the copyright holder for use in the project.
+
+2. Prohibited Uses
+Without prior express written consent from the copyright holder, you may NOT:
+  (a) No Redistribution: Redistribute, republish, mirror, upload, or share the
+      source code, modified or derivative source code, compiled binaries (such
+      as .ipa or .app files), or installation packages with any third party.
+  (b) No Store or Public Distribution: Package, rebrand, or submit the Software
+      or any derivative work to the Apple App Store, public TestFlight links,
+      enterprise signing platforms, or any third-party app store or distribution
+      channel.
+  (c) No Commercial Use or Resale: Sell, resell, license, rent, monetize, offer
+      paid signing/packaging services, bundle into paid products or services, or
+      otherwise commercially exploit any part of the code, design, or visual
+      assets (including docs/showcase/* and app icons).
+  (d) No Removal of Notices: Remove, obscure, or alter any copyright notice,
+      attribution, or this LICENSE file.
+
+3. Disclaimer of Warranty & Third-Party Notice
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS
+FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL THE COPYRIGHT
+HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM OR IN
+CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+Weilan is an independent, unofficial third-party client created for personal
+learning and technical exploration and is not affiliated with, endorsed by, or
+sponsored by Weibo Corporation.
+
+4. Written Authorization & Termination
+Any use beyond Section 1 requires prior written permission from ericgidseg via
+GitHub Issues (https://github.com/ericgidseg/WeiLan/issues). Any breach of this
+License automatically terminates all permissions granted hereunder.
